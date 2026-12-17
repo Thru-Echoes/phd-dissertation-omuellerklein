@@ -1,0 +1,54 @@
+{
+ "log": "dissertation",
+ "rule": "First release of the decision log: entries selected by hand from the full TRACE log, which is kept privately. Each entry is a decision in its final form, accepted or revised by the author, on a step of the work as the text describes it. Work that was later reversed or set aside is left out. People who are not authors are named by role. Further entries are added as each part of the log is reviewed.",
+ "source_projects": [
+  "dissertation-phd"
+ ],
+ "source_sessions": 297,
+ "source_events": 1163,
+ "left_out": {},
+ "steps": [
+  {
+   "step": "Chapter 1",
+   "set_aside": 0,
+   "events": [
+    {
+     "time": "2026-12-17T17:36:21.477081Z",
+     "session": "trace_20261217_cfa6e3",
+     "event": "evt_003",
+     "role": "decision",
+     "text": "The Chapter 1 repository shares only counts of the survey answers, never the raw answers.",
+     "proposed_by": "human",
+     "resolution": "accepted",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "step": "Chapter 2",
+   "set_aside": 0,
+   "events": [
+    {
+     "time": "2026-11-24T21:33:28.609830Z",
+     "session": "trace_20261124_968688",
+     "event": "evt_001",
+     "role": "decision",
+     "text": "The third case study of Chapter 2 (presidential language and corporate language) does not use the conformal filter at all.",
+     "proposed_by": "human",
+     "resolution": "accepted",
+     "note": ""
+    },
+    {
+     "time": "2026-12-07T18:17:30.002009Z",
+     "session": "trace_20261207_0c8de6",
+     "event": "evt_001",
+     "role": "decision",
+     "text": "Chapter 2 is refocused: the case study of US presidents and S&P 500 companies (case study 3) is the chapter's primary focus, the REAP method is introduced through it, and the two other case studies show the method applied to other datasets. The title and abstract change to match.",
+     "proposed_by": "human",
+     "resolution": "accepted",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}
